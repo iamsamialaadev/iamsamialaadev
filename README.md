@@ -1,6 +1,6 @@
 # Hi, I'm Sami Alaa 👋
 
-**Founder of NinJa · Creative Strategist · Flutter Developer**
+**Founder of NinJa · Creative Strategist · Flutter Developer**<br>
 I build brands, digital products and marketing systems — from the idea to launch.
 
 - 🧭 Founder of **[NinJa](https://ninjaglobal.vercel.app)**: a digital brand ecosystem that builds and runs its own brands and products.
@@ -21,9 +21,9 @@ I build brands, digital products and marketing systems — from the idea to laun
 
 ## 🛠️ Skills
 
-**Development:** Flutter · Dart · Firebase · HTML · CSS · JavaScript · Vercel
-**Design:** Brand & visual identity · UI/UX · Social media design · Video editing
-**Business:** Sales · Digital marketing · Brand strategy · Social media management
+- **Development:** Flutter · Dart · Firebase · HTML · CSS · JavaScript · Vercel
+- **Design:** Brand & visual identity · UI/UX · Social media design · Video editing
+- **Business:** Sales · Digital marketing · Brand strategy · Social media management
 
 ## 🌐 Find me
 
