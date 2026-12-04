@@ -1,24 +1,35 @@
-# 💫 About Me:
-Hi, I'm Sami Alaa 👋<br>Flutter Developer | Sales & Marketing | Brand & Visual Identity<br>I work across technology, design, sales, and marketing, combining creative thinking with business-oriented digital solutions.<br><br>🚀 What I Do<br>📱 Flutter Development<br>🎨 Brand & Visual Identity<br>🧩 UI/UX Design<br>📈 Sales & Marketing<br>📣 Advertising & social media<br>💼 Brand Strategy<br>🛠️ Skills<br>Development<br><br>Flutter<br>Dart<br>Firebase<br>Design<br><br>Brand Identity<br>Visual Identity<br>UI/UX<br>Graphic Design<br>Social Media Design<br>Sales & Marketing<br><br>Sales<br>Digital Marketing<br>Social Media Marketing<br>Brand Strategy<br>Business Development<br>📌 Currently<br>Building digital products with Flutter while developing my experience across branding, visual communication, sales, and marketing.
+# Hi, I'm Sami Alaa 👋
 
+**Founder of NinJa · Creative Strategist · Flutter Developer**
+I build brands, digital products and marketing systems — from the idea to launch.
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/iamsamialaa) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/iamsamialaa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/iamsamialaa) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/iamsamialaa) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/iamsamialaa) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:iamsamialaa@gmail.com) 
+- 🧭 Founder of **[NinJa](https://ninjaglobal.vercel.app)**: a digital brand ecosystem that builds and runs its own brands and products.
+- 📈 Sales & Marketing Manager at Petra Concrete Repairing (Egypt · KSA · UAE).
+- 📱 I design and build the NinJa apps myself with Flutter, Dart and Firebase.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=iamsamialaa&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=iamsamialaa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=iamsamialaa&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🚀 What I'm building
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Product | What it is | Link |
+|---|---|---|
+| **NinJa TAVRYN** | Brand & venture building, from idea to launch | [tavrynglobal.vercel.app](https://tavrynglobal.vercel.app) |
+| **Cashly** | Personal money & expense management | [cashlyglobal.vercel.app](https://cashlyglobal.vercel.app) |
+| **Wird / ورد** | Free Quran listening & Mushaf app, in Kufi type (Android · iOS · Web) | [wirdglobal.vercel.app](https://wirdglobal.vercel.app) |
+| **DAYIN** | Your day, habits, health & gym in one app | [dayinglobal.vercel.app](https://dayinglobal.vercel.app) |
+| **OUTFITI** | Fashion, outfits & wardrobe | In design |
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=iamsamialaa&limit=5&theme=dark&combine_all_yearly_contributions=true)
+> The app repos are private. Ask me if you'd like a walkthrough.
 
----
-[![](https://komarev.com/ghpvc/?username=iamsamialaa&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🛠️ Skills
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Development:** Flutter · Dart · Firebase · HTML · CSS · JavaScript · Vercel
+**Design:** Brand & visual identity · UI/UX · Social media design · Video editing
+**Business:** Sales · Digital marketing · Brand strategy · Social media management
+
+## 🌐 Find me
+
+[Website](https://iamsamialaa.vercel.app) · [LinkedIn](https://linkedin.com/in/iamsamialaa) · [Behance](https://behance.net/iamsamialaa) · [Vimeo](https://vimeo.com/iamsamialaa) · [Pinterest](https://pinterest.com/iamsamialaa) · [Instagram](https://instagram.com/iamsamialaa) · [X](https://x.com/iamsamialaa) · [Email](mailto:iamsamialaa@gmail.com)
+
+## 📊 GitHub stats
+
+![](https://github-readme-stats.shion.dev/api?username=iamsamialaadev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://streak-stats.demolab.com/?user=iamsamialaadev&theme=dark&hide_border=false)
