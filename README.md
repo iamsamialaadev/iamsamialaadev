@@ -40,7 +40,7 @@ I build brands, digital products and marketing systems — from the first idea t
   <tr>
     <td width="50%" valign="top">
       <h3>📖 Wird · ورد</h3>
-      Free Quran listening &amp; Mushaf app in Kufi type. Android · iOS · Web.<br><br>
+      Free Quran listening &amp; Mushaf app in Kufi type. Android · Web (iPhone via the web).<br><br>
       <a href="https://wirdglobal.vercel.app"><img src="https://img.shields.io/badge/Visit-wirdglobal-3EF8C2?style=flat-square&labelColor=0D1B2A" alt="Wird"></a>
     </td>
     <td width="50%" valign="top">
